@@ -11,21 +11,6 @@ Em busca da primeira oportunidade na área de Dados.
 
 ---
 
-### 🤖 Linguagens e Tecnologias
-
-<div align="left">
-
-<img src="https://skillicons.dev/icons?i=python" height="45" />
-<img src="https://skillicons.dev/icons?i=mysql" height="45" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="45" />
-<img src="https://skillicons.dev/icons?i=docker" height="45" />
-<img src="https://skillicons.dev/icons?i=postgres" height="45" />
-<img src="https://skillicons.dev/icons?i=aws" height="45" />
-<img src="https://skillicons.dev/icons?i=linux" height="45" />
-<img src="https://skillicons.dev/icons?i=git" height="45" />
-
-</div>
-
 ---
 
 ### 🚀 Projetos em Destaque
